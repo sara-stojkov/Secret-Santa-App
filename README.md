@@ -4,6 +4,18 @@ Web aplikacija u kojoj uneseš imena i mejlove učesnika, dodaš ograničenja (n
 
 **Tehnologije:** Next.js (App Router) + TypeScript, slanje mejlova preko SMTP-a (`nodemailer`), testovi u Vitest-u.
 
+## Izgled aplikacije
+
+Izgled aplikacije:
+
+<img src="images/app-gui-1.png" alt="App - Screen One" style="width: 70%; max-width: 500px; height: auto;" />
+
+<img src="images/app-gui-2.png" alt="App - Screen Two" style="width: 70%; max-width: 500px; height: auto;" />
+
+Izgled mejla koji dobijaju učesnici:
+
+<img src="images/email-look.png" alt="Email the Participants Recieve" style="width: 70%; max-width: 500px; height: auto;" />
+
 ## Kako radi
 
 - Izvlačenje je backtracking algoritam sa kriptografski sigurnim random generatorom (`src/lib/draw.ts`).
